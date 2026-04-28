@@ -1,0 +1,21 @@
+Retrieval-Augmented Generation (RAG) is a technique that grounds large
+language model responses in an external knowledge source. A typical RAG
+system has three stages: (1) ingestion, where documents are split into
+chunks and embedded; (2) retrieval, where a vector similarity search
+finds chunks relevant to the user's question; and (3) generation, where
+the chunks are injected into the model prompt as context.
+
+Chunking strategy matters more than people expect. Chunks that are too
+small lose context; chunks that are too large dilute the signal and waste
+tokens. A common starting point is 500-1000 characters with 10-20%
+overlap between consecutive chunks.
+
+Citations are critical for trust. When a RAG system shows the user which
+passages were used to answer a question, the user can verify the claim
+themselves and catch hallucinations. Citation metadata is attached to
+each chunk at ingestion time and surfaced in the UI at answer time.
+
+Evaluation should cover at least two failure modes. Faithfulness asks
+whether the answer is supported by the retrieved context. Relevance asks
+whether the answer is on-topic for the question. A system can score high
+on one and fail on the other.

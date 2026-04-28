@@ -1,0 +1,12 @@
+streamlit>=1.36
+langchain>=0.2.0
+langchain-openai>=0.1.0
+langchain-community>=0.2.0
+langchain-chroma>=0.1.2
+chromadb>=0.5.0
+openai>=1.30
+pypdf>=4.2
+python-dotenv>=1.0
+tiktoken>=0.7
+pytest>=8.0
+numpy>=1.26

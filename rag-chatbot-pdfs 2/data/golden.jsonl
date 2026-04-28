@@ -1,0 +1,4 @@
+{"question": "What are the three stages of a typical RAG system?", "expected_substring": "ingestion"}
+{"question": "Why does chunk size matter?", "expected_substring": "context"}
+{"question": "Why are citations important in RAG?", "expected_substring": "trust"}
+{"question": "What two failure modes should RAG evaluation cover?", "expected_substring": "faithfulness"}
